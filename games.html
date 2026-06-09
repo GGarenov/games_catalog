@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameVault — All Games</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="games">
+    <!-- ── Navbar ── -->
+    <nav class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-icon">⚡</span>
+          Game Vault<span>by Miro Vasilev</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html" class="active">Games</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="section">
+        <!-- Page title -->
+        <div class="section-header" style="margin-bottom: 1.25rem">
+          <h1 class="section-title">
+            Game <span class="accent">Catalog</span>
+          </h1>
+          <span
+            style="color: var(--muted); font-size: 0.85rem"
+            id="game-count"
+          ></span>
+        </div>
+
+        <!-- ── Filter bar ── -->
+        <div class="filter-bar">
+          <button class="filter-chip active" data-genre="all">All</button>
+          <button class="filter-chip" data-genre="Sandbox">Sandbox</button>
+          <button class="filter-chip" data-genre="Action">Action</button>
+          <button class="filter-chip" data-genre="Shooter">Shooter</button>
+          <button class="filter-chip" data-genre="Sports">Sports</button>
+          <div class="search-wrap">
+            <span class="icon">🔍</span>
+            <input type="text" id="search-input" placeholder="Search games…" />
+          </div>
+        </div>
+
+        <!-- ── Grid ── -->
+        <div class="games-grid" id="games-grid">
+          <!-- Populated by script.js -->
+          <div class="empty-state" style="grid-column: 1/-1">
+            <div class="icon">⏳</div>
+            <p>Loading games…</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ── Footer ── -->
+    <footer>
+      <div class="container footer-inner">
+        <span>© 2026 GameVault — by Miroslav Vasilev</span>
+        <span>
+          <a href="index.html">Home</a> · <a href="games.html">Games</a> ·
+          <a href="about.html">About</a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
